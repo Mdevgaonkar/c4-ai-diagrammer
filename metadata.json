@@ -1,0 +1,5 @@
+
+{
+  "name": "C4 AI Diagrammer",
+  "description": "An AI-powered web application that helps users create C4 model system design diagrams using natural language. It generates and renders C4-PlantUML code, allowing for iterative improvements through a chat interface."
+}
